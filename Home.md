@@ -8,6 +8,6 @@ Branch `riscv-v` adds support for the RISC-V cycle counter (for RV64 & RV32) and
 
 # Acknowledgements
 
-This work has partly been done as part of the European Processor Initiative project.
+This work has partly been done as part of the [European Processor Initiative](https://www.european-processor-initiative.eu/) project.
 
 The European Processor Initiative (EPI) (FPA: 800928) has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement EPI-SGA1: 826647
