@@ -16,7 +16,7 @@ Currently the SVE option is not added to the compiler automatically by configure
 For instance:
 
 ```
-./configure --enable-neon --enable-sve --enable-fma --enable-armv8-cntvct-el0  CFLAGS="-O3 -march=armv8.2-a+sve" CXXFLAGS="-O3 -march=armv8.2-a+sve" FFLAGS="-O3 -march=armv8.2-a+sve"
+./configure --enable-neon --enable-sve --enable-armv8-cntvct-el0  CFLAGS="-O3 -march=armv8.2-a+sve" CXXFLAGS="-O3 -march=armv8.2-a+sve" FFLAGS="-O3 -march=armv8.2-a+sve"
 
 ```
 
